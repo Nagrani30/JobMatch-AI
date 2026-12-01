@@ -13,6 +13,6 @@
 ## Установка
 
 ```bash
-git clone https://github.com/ваш-username/JobMatch-AI.git
+git clone https://github.com/Nagrani30/JobMatch-AI.git
 cd JobMatch-AI
 pip install -r requirements.txt
