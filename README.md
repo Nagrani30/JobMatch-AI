@@ -1,2 +1,18 @@
-# JobMatch-AI
-building AI course project 
+# JobMatch AI
+
+Умный помощник для поиска работы на основе искусственного интеллекта.
+
+## Что умеет
+
+- Анализирует резюме
+- Подбирает подходящие вакансии
+- Предлагает улучшения резюме
+- Генерирует сопроводительные письма
+- Готовит к собеседованию (типичные вопросы)
+
+## Установка
+
+```bash
+git clone https://github.com/ваш-username/JobMatch-AI.git
+cd JobMatch-AI
+pip install -r requirements.txt
